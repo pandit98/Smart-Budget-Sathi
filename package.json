@@ -1,0 +1,32 @@
+{
+  "name": "smart-budget-sathi",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Smart Budget Sathi - Your AI-powered personal budget management assistant",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"vite\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "server": "node server.js",
+    "start": "npm run dev"
+  },
+  "keywords": ["budget", "finance", "ai", "money-management"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "lucide-react": "^0.292.0",
+    "openai": "^4.5.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "chart.js": "^4.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^8.2.2",
+    "vite": "^5.0.8"
+  }
+}
